@@ -68,7 +68,7 @@ with essential navigation instructions.
 | Destination search | Google Places |
 | Voice integration | ElevenLabs |
 | Automated testing | Jest, TypeScript checks |
-| Version control and CI | Git, GitHub, GitHub Actions |
+| Version control | Git, GitHub |
 | Development environments | Visual Studio Code, Xcode |
 
 The technology stack represents the development and
@@ -116,8 +116,14 @@ objectives.
 
 ### Supporting Engineering Documentation
 
-- [Software Engineering and DevSecOps](https://github.com/port-zero-cyber/professional-portfolio/tree/main/software-engineering/devsecops)
-- [Secure Application Architecture](https://github.com/port-zero-cyber/professional-portfolio/tree/main/software-engineering/secure-application-architecture)
+The following eleven publications document Faulty Logic
+Labs' independent SarcasticGPS engineering methodology,
+security architecture, and historical verification evidence.
+
+- [Faulty Logic Labs Engineering Portfolio](https://github.com/port-zero-cyber/professional-portfolio/tree/main/software-engineering/faulty-logic-labs)
+
+- [Faulty Logic Labs - DevSecOps and Software Quality Assurance](https://github.com/port-zero-cyber/professional-portfolio/tree/main/software-engineering/faulty-logic-labs/devsecops)
+- [Faulty Logic Labs - Secure Application Architecture](https://github.com/port-zero-cyber/professional-portfolio/tree/main/software-engineering/faulty-logic-labs/secure-application-architecture)
 - [Professional Technical Portfolio](https://github.com/port-zero-cyber/professional-portfolio)
 
 ## About Faulty Logic Labs
